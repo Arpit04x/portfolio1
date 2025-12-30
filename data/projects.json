@@ -1,0 +1,36 @@
+[
+  {
+    "id": "project-1",
+    "title": "E-Commerce Platform",
+    "description": "A modern e-commerce solution with seamless checkout, inventory management, and analytics dashboard.",
+    "technologies": ["React", "TypeScript", "Node.js"],
+    "imageUrl": "",
+    "liveUrl": "#",
+    "githubUrl": "#",
+    "createdAt": "2024-01-15T10:00:00.000Z",
+    "updatedAt": "2024-01-15T10:00:00.000Z"
+  },
+  {
+    "id": "project-2",
+    "title": "Task Management App",
+    "description": "A collaborative task management tool with real-time updates, team collaboration, and intuitive UI.",
+    "technologies": ["Vue.js", "Firebase", "Tailwind"],
+    "imageUrl": "",
+    "liveUrl": "#",
+    "githubUrl": "#",
+    "createdAt": "2024-02-20T10:00:00.000Z",
+    "updatedAt": "2024-02-20T10:00:00.000Z"
+  },
+  {
+    "id": "project-3",
+    "title": "Analytics Dashboard",
+    "description": "A comprehensive analytics platform with data visualization, custom reports, and real-time metrics.",
+    "technologies": ["Next.js", "GraphQL", "PostgreSQL"],
+    "imageUrl": "",
+    "liveUrl": "#",
+    "githubUrl": "#",
+    "createdAt": "2024-03-10T10:00:00.000Z",
+    "updatedAt": "2024-03-10T10:00:00.000Z"
+  }
+]
+
